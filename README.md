@@ -6,7 +6,8 @@
 **Author:** Longfei Hong (Independent researcher, Wuhan, China)  
 **Contact:** honglongfei@qq.com  
 **Date:** July 15, 2026  
-**DOI:** [Pending — will be updated from Zenodo]
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21418508.svg)](https://doi.org/10.5281/zenodo.21418508)
 
 ---
 
@@ -78,6 +79,20 @@ python deep_9x1_analysis.py
 - 3x+1 orbit convergence: 99,999 orbits, all converge to 1 (max v=20)
 - 5x+1 cycles: confirmed (13→33→83→13)
 - 9x+1 divergence: confirmed (explosive growth > 10^15 in 40-60 steps)
+
+---
+
+## Citation
+
+```bibtex
+@article{hong2026crossmetric,
+  title={Cross-Metric Dynamics: A Unified Classification Theory of Generalized Collatz Maps},
+  author={Hong, Longfei},
+  year={2026},
+  doi={10.5281/zenodo.21418508},
+  note={Preprint}
+}
+```
 
 ---
 
